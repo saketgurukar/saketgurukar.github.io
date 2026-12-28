@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saketgurukar.github.io/sitemap.xml
